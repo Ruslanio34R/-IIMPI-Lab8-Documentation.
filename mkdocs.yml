@@ -1,0 +1,23 @@
+site_name: delivery-cli — ЛР8
+site_description: Документация команды 2РП-ИС
+theme:
+  name: material
+  language: ru
+markdown_extensions:
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Главная: index.md
+  - Архитектура: architecture.md
+  - Пользователь: user-guide.md
+  - Эксплуатация: runbook.md
+  - CLI: api.md
+  - ADR:
+      - YAML: adr/001-yaml.md
+      - Коды: adr/002-exit-codes.md
+      - Логи: adr/003-logging.md
+  - Трассировка: traceability.md
+  - Отчёт: report.md
